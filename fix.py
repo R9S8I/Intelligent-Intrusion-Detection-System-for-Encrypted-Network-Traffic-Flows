@@ -1,0 +1,8 @@
+﻿f = open('app.py', 'r', encoding='utf-8')
+content = f.read()
+f.close()
+content = content.replace('show_df.style.applymap', 'show_df.style.map')
+f = open('app.py', 'w', encoding='utf-8')
+f.write(content)
+f.close()
+print('Fixed successfully!')
